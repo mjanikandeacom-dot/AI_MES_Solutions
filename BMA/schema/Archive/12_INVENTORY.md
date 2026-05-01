@@ -1,0 +1,18 @@
+# Cluster 12 — Inventory & Warehouse
+_Column detail: see **cols_12_INVENTORY.md** (auto-generated)._
+
+_Populate column sections only if an Inventory/WMS DDS is in scope._
+_Status: INDEX only — columns TBD_
+
+## Tables in this cluster
+INVENTORY, INVENTORY_STATUS, INVENTORY_CLASS, INVENTORY_HISTORY, INVENTORY_RESERVATION,
+INVENTORY_SERIAL_NO, LOT_NO, LOT_NO_HOLD,
+WAREHOUSE, WAREHOUSE_LOCATION, WAREHOUSE_LOCATION_CLASS, WAREHOUSE_LOCATION_HOLD,
+CONTAINER, CONTAINER_CLASS, CONTAINER_STATUS,
+SERIAL_NO, SERIAL_NO_HOLD,
+COUNT_DOCUMENT, COUNT_DEFINITION, COUNT_PROCEDURE, COUNT_STATUS,
+ZONE
+
+---
+
+_Populate this cluster when working on an Inventory or WMS DDS._
